@@ -1,0 +1,25 @@
+.text {
+    background-image: linear-gradient(135deg, #f97316, #fbbf24);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.section{
+    margin-top: 120px;
+}
+.bord{
+    border: 2px solid #000;
+}
+.rem{
+    border-bottom-left-radius: 15px;
+    border-top-left-radius: 15px;
+}
+a {
+    text-decoration: none;
+    color: #fff;
+}
+.two{
+    background-image:linear-gradient( 90deg , #0a0a0a, #ff6900 ) ;
+}
+.last{
+    direction: rtl;
+}
